@@ -289,6 +289,7 @@ function Profile() {
                       placeholder="••••••••"
                       value={passwordForm.currentPassword}
                       onChange={handlePasswordChange}
+                      autoComplete="current-password"
                       required
                     />
                   </div>
@@ -301,6 +302,7 @@ function Profile() {
                       placeholder="••••••••"
                       value={passwordForm.newPassword}
                       onChange={handlePasswordChange}
+                      autoComplete="new-password"
                       required
                     />
                   </div>
@@ -313,6 +315,7 @@ function Profile() {
                       placeholder="••••••••"
                       value={passwordForm.confirmPassword}
                       onChange={handlePasswordChange}
+                      autoComplete="new-password"
                       required
                     />
                   </div>

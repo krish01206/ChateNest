@@ -104,6 +104,7 @@ function Login() {
                   className="form-control premium-input"
                   onChange={handleChange}
                   value={form.email}
+                  autoComplete="email"
                   required
                 />
               </div>
@@ -117,6 +118,7 @@ function Login() {
                   className="form-control premium-input"
                   onChange={handleChange}
                   value={form.password}
+                  autoComplete="current-password"
                   required
                 />
               </div>

@@ -104,6 +104,7 @@ function Register() {
                   className="form-control premium-input"
                   onChange={handleChange}
                   value={form.name}
+                  autoComplete="name"
                   required
                 />
               </div>
@@ -117,6 +118,7 @@ function Register() {
                   className="form-control premium-input"
                   onChange={handleChange}
                   value={form.email}
+                  autoComplete="email"
                   required
                 />
               </div>
@@ -130,6 +132,7 @@ function Register() {
                   className="form-control premium-input"
                   onChange={handleChange}
                   value={form.password}
+                  autoComplete="new-password"
                   required
                 />
               </div>
