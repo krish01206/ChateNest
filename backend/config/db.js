@@ -2,14 +2,19 @@ const mongoose = require("mongoose");
 
 const connectDB = async () => {
     try {
+        if (!process.env.MONGO_URI) {
+            console.error("FATAL: process.env.MONGO_URI is undefined! Check Render Environment Variables.");
+            return;
+        }
 
-        await mongoose.connect(process.env.MONGO_URI);
+        const conn = await mongoose.connect(process.env.MONGO_URI, {
+            serverSelectionTimeoutMS: 5000,
+        });
 
-        console.log("MongoDB Connected Successfully");
+        console.log(`MongoDB Connected Successfully: ${conn.connection.host}`);
 
     } catch (error) {
-
-        console.error("Database connection failed. Express will continue running but DB calls might fail.");
+        console.error("MongoDB Connection Error:", error.message || error);
     }
 };
 
